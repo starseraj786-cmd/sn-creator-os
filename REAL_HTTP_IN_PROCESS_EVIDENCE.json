@@ -1,0 +1,30 @@
+{
+  "port": 33971,
+  "results": {
+    "/health": {
+      "error": "Remote end closed connection without response"
+    },
+    "/ready": {
+      "error": "Remote end closed connection without response"
+    },
+    "/": {
+      "error": "Remote end closed connection without response"
+    },
+    "/unknown": {
+      "error": "Remote end closed connection without response"
+    }
+  },
+  "checks": {
+    "health": false,
+    "ready": false,
+    "home": false,
+    "unknown": false
+  },
+  "passed": 0,
+  "total": 4,
+  "in_process": true,
+  "persistent_subprocess": false,
+  "docker": false,
+  "clean_shutdown": true,
+  "status": "IN-PROCESS REAL HTTP REGRESSION"
+}

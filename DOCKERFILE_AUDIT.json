@@ -1,0 +1,27 @@
+{
+  "dockerfile_present": true,
+  "from": [
+    "FROM python:3.12-slim@sha256:57cd7c3a7a273101a6485ba99423ee568157882804b1124b4dd04266317710de"
+  ],
+  "workdir": [
+    "WORKDIR /app"
+  ],
+  "expose": [
+    "EXPOSE 8000"
+  ],
+  "cmd": [
+    "CMD [\"python\", \"server.py\"]"
+  ],
+  "entrypoint": [],
+  "run": [
+    "RUN addgroup --system appgroup && adduser --system --ingroup appgroup appuser \\"
+  ],
+  "copy_add": [
+    "COPY . /app"
+  ],
+  "has_pip_install": false,
+  "has_requirements_copy": false,
+  "has_server_start": true,
+  "has_port_exposure": true,
+  "status": "DOCKERFILE STATIC AUDIT"
+}

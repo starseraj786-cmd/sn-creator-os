@@ -1,0 +1,14 @@
+{
+  "server_syntax": "PASS",
+  "handler_class": "PASS",
+  "do_GET_found": true,
+  "route_literals": [
+    "/",
+    "/health",
+    "/ready"
+  ],
+  "live_network_request": false,
+  "persistent_process": false,
+  "docker": false,
+  "status": "STATIC HANDLER EXTRACTION COMPLETE"
+}

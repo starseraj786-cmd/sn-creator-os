@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "socket_listening": false,
+    "home_200": false,
+    "health_200": false,
+    "health_payload": false,
+    "ready_200": false,
+    "ready_payload": false,
+    "missing_404": false
+  },
+  "passed": 0,
+  "total": 7,
+  "diagnostic": {
+    "socket": false,
+    "http": {
+      "/": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "/health": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "/ready": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      },
+      "/missing": {
+        "error": "<urlopen error [Errno 111] Connection refused>"
+      }
+    },
+    "stderr": "",
+    "socket_error": "[Errno 111] Connection refused"
+  },
+  "docker_runtime_verified": false,
+  "production_deployed": false,
+  "status": "LOCAL HTTP DIAGNOSTIC COMPLETE"
+}

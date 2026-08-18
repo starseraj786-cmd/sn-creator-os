@@ -1,0 +1,12 @@
+{
+  "dockerfile_created": true,
+  "compose_created": true,
+  "security_hardening": [
+    "read_only_filesystem",
+    "no_new_privileges",
+    "tmpfs"
+  ],
+  "secrets_template": true,
+  "production_deployed": false,
+  "status": "DEPLOYMENT CONFIG READY \u2014 PRODUCTION DEPLOYMENT NOT EXECUTED"
+}

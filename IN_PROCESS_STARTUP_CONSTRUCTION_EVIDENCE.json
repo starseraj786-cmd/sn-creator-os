@@ -1,0 +1,18 @@
+{
+  "source_file": "/mnt/data/snm_creator_os_v4.29/server.py",
+  "startup_host": "127.0.0.1",
+  "startup_port": 18999,
+  "server_address": [
+    "127.0.0.1",
+    18999
+  ],
+  "socket_getsockname": [
+    "127.0.0.1",
+    18999
+  ],
+  "so_acceptconn": 1,
+  "tcp_probe": "CONNECTED",
+  "constructor_listener_ok": true,
+  "serve_forever_called": false,
+  "status": "IN-PROCESS STARTUP CONSTRUCTION VERIFIED"
+}

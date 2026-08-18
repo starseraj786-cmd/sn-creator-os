@@ -1,0 +1,11 @@
+{
+  "writes": 250,
+  "successful_writes": 250,
+  "success_rate": 1.0,
+  "rows_verified": 250,
+  "tenants_verified": 10,
+  "workers": 20,
+  "p95_seconds": 0.33207668099998955,
+  "database": "SQLite WAL",
+  "scope": "local database concurrency/stress test"
+}

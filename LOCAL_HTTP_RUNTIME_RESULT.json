@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "server_starts": true,
+    "home_200": false,
+    "health_200": false,
+    "health_payload": false,
+    "ready_200": false,
+    "ready_payload": false
+  },
+  "passed": 1,
+  "total": 6,
+  "prior_startup_error": "",
+  "runtime": "local Python HTTP server",
+  "docker_runtime_verified": false,
+  "production_deployed": false
+}

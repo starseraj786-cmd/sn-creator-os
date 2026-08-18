@@ -1,0 +1,23 @@
+{
+  "syntax_ok": true,
+  "startup_source": "20: if __name__==\"__main__\":\n21:     ThreadingHTTPServer((\"127.0.0.1\",int(os.environ.get(\"PORT\",\"8000\"))),Handler).serve_forever()",
+  "server_constructors": [
+    {
+      "line": 21,
+      "function": "ThreadingHTTPServer",
+      "args": [
+        "('127.0.0.1', int(os.environ.get('PORT', '8000')))",
+        "Handler"
+      ],
+      "keywords": {}
+    }
+  ],
+  "serve_forever_calls": [
+    {
+      "line": 21
+    }
+  ],
+  "bind_address_in_constructor": true,
+  "port_expression_in_constructor": true,
+  "status": "STARTUP CONSTRUCTOR ARGUMENT AUDIT"
+}

@@ -1,0 +1,10 @@
+{
+  "base_image": "python:3.12-slim",
+  "pinned": "sha256:57cd7c3a7a273101a6485ba99423ee568157882804b1124b4dd04266317710de",
+  "platform": "linux/amd64",
+  "source": "Docker Official Image / Docker Hub",
+  "static_pin_check": true,
+  "docker_runtime_verified": false,
+  "cve_scan_verified": false,
+  "status": "IMMUTABLE BASE IMAGE PIN APPLIED"
+}

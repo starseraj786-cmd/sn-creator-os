@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "no_static_findings": true,
+    "human_approval_required": true,
+    "no_external_side_effects": true,
+    "tenant_isolation": true,
+    "recovery_is_simulated": true,
+    "no_production_recovery": true
+  },
+  "passed": 6,
+  "total": 6,
+  "static_findings": [],
+  "scope": "local static security + safety invariant audit; not a penetration test"
+}

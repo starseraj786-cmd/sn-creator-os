@@ -1,0 +1,27 @@
+{
+  "send_response_calls": [
+    {
+      "status": 200,
+      "line": 15
+    }
+  ],
+  "if_structure": [
+    {
+      "line": 11,
+      "test": "self.path == '/health'",
+      "has_else": false
+    },
+    {
+      "line": 12,
+      "test": "self.path == '/ready'",
+      "has_else": false
+    },
+    {
+      "line": 13,
+      "test": "self.path == '/'",
+      "has_else": false
+    }
+  ],
+  "unknown_route_404_present": false,
+  "status": "UNKNOWN ROUTE BRANCH ANALYSIS COMPLETE"
+}

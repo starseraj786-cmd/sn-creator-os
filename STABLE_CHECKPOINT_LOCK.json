@@ -1,0 +1,16 @@
+{
+  "checkpoint": "SN CREATOR OS v4.30",
+  "status": "LOCKED_STABLE",
+  "server_sha256": "fb76b71dfdfc5941ff0c43afc90ac7ed267fe3fb6ce76032ed84ae588179ead8",
+  "verified": {
+    "syntax": true,
+    "health_200": true,
+    "ready_200": true,
+    "home_200": true,
+    "unknown_404": true,
+    "serve_forever": true,
+    "clean_shutdown": true
+  },
+  "next_phase": "deployment_runtime_packaging",
+  "rule": "Do not modify application routing while this checkpoint remains locked."
+}

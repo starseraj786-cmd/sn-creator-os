@@ -1,0 +1,19 @@
+{
+  "path_comparisons": [
+    "/",
+    "/health",
+    "/ready"
+  ],
+  "send_response_statuses": [
+    200
+  ],
+  "candidate_payload_literals": [
+    "ok",
+    "ready"
+  ],
+  "do_get_source_lines": [
+    10,
+    17
+  ],
+  "status": "RESPONSE LOGIC EXTRACTION COMPLETE"
+}

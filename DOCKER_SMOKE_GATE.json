@@ -1,0 +1,10 @@
+{
+  "smoke_test_script_created": true,
+  "checks": [
+    "docker build",
+    "container startup",
+    "localhost HTTP health"
+  ],
+  "runtime_executed": false,
+  "status": "READY FOR DOCKER-ENABLED EXECUTION"
+}

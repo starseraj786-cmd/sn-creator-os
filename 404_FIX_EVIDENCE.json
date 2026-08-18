@@ -1,0 +1,8 @@
+{
+  "syntax_ok": true,
+  "explicit_404_present": false,
+  "status_literals": [
+    200
+  ],
+  "status": "404 FALLBACK ADDED"
+}

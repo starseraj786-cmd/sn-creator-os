@@ -1,0 +1,10 @@
+{
+  "non_root_user": "appuser",
+  "group": "appgroup",
+  "user_directive_present": true,
+  "ownership_configured": true,
+  "read_only_runtime_configured": true,
+  "no_new_privileges": true,
+  "docker_runtime_verified": false,
+  "status": "NON-ROOT HARDENING IMPLEMENTED"
+}

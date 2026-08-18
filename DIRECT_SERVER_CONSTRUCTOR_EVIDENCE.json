@@ -1,0 +1,19 @@
+{
+  "requested": [
+    "127.0.0.1",
+    18994
+  ],
+  "server_address": [
+    "127.0.0.1",
+    18994
+  ],
+  "socket_getsockname": [
+    "127.0.0.1",
+    18994
+  ],
+  "socket_acceptconn": 1,
+  "server_fileno": 64,
+  "tcp_probe_before_serve_forever": "CONNECTED",
+  "constructor_creates_listener": true,
+  "status": "DIRECT HTTP SERVER CONSTRUCTOR TEST"
+}

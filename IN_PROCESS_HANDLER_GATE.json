@@ -1,0 +1,12 @@
+{
+  "syntax_ok": true,
+  "handler_class_detected": "Handler",
+  "routes_detected": [
+    "/",
+    "/health",
+    "/ready"
+  ],
+  "persistent_process_used": false,
+  "docker_used": false,
+  "status": "IN-PROCESS STATIC HANDLER VALIDATION"
+}

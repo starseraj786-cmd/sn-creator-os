@@ -1,0 +1,7 @@
+{
+  "health_endpoint": "/health",
+  "readiness_endpoint": "/ready",
+  "implementation": true,
+  "runtime_tested": false,
+  "status": "IMPLEMENTED \u2014 RUNTIME TEST PENDING"
+}

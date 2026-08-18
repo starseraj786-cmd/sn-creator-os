@@ -1,0 +1,9 @@
+{
+  "rollback_strategy_defined": true,
+  "trigger_conditions": 4,
+  "pre_deploy_checks": 5,
+  "post_deploy_checks": 5,
+  "human_approval_for_destructive_recovery": true,
+  "runtime_rollback_executed": false,
+  "status": "ROLLBACK/RECOVERY PLAN LOCKED \u2014 DRILL PENDING"
+}

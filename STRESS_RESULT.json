@@ -1,0 +1,8 @@
+{
+  "requests": 250,
+  "successes": 250,
+  "success_rate": 1.0,
+  "workers": 20,
+  "p95_seconds": 1.95810000604979e-05,
+  "scope": "recovered service-level stress benchmark"
+}

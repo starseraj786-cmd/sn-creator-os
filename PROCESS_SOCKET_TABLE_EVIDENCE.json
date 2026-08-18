@@ -1,0 +1,218 @@
+{
+  "port": 18993,
+  "pid": 884,
+  "process_alive": false,
+  "process_tcp": {
+    "net/tcp": [
+      {
+        "local": "0.0.0.0:8080",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:42873",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:44473",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:57783",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:46571",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:50521",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "0.0.0.0:1384",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:51275",
+        "remote": "0.0.0.0:0",
+        "state": "0A",
+        "state_name": "LISTEN"
+      },
+      {
+        "local": "127.0.0.1:53744",
+        "remote": "127.0.0.1:44473",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:53754",
+        "remote": "127.0.0.1:44473",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:44473",
+        "remote": "127.0.0.1:53744",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:59246",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:42966",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:42980",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:42996",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:43012",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:50521",
+        "remote": "127.0.0.1:51092",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:42873",
+        "remote": "127.0.0.1:55234",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:48946",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:48960",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:48962",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:48972",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:48974",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:48986",
+        "remote": "127.0.0.1:8080",
+        "state": "06",
+        "state_name": "TIME_WAIT"
+      },
+      {
+        "local": "127.0.0.1:57783",
+        "remote": "127.0.0.1:33786",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:39806",
+        "remote": "127.0.0.1:51275",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:39818",
+        "remote": "127.0.0.1:51275",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:33770",
+        "remote": "127.0.0.1:57783",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:33786",
+        "remote": "127.0.0.1:57783",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:55234",
+        "remote": "127.0.0.1:42873",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:57783",
+        "remote": "127.0.0.1:33770",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:51275",
+        "remote": "127.0.0.1:39806",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:51275",
+        "remote": "127.0.0.1:39818",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      },
+      {
+        "local": "127.0.0.1:51092",
+        "remote": "127.0.0.1:50521",
+        "state": "01",
+        "state_name": "ESTABLISHED"
+      }
+    ],
+    "net/tcp6": []
+  },
+  "global_tcp_entries_for_port": [],
+  "stdout": "",
+  "stderr": "",
+  "status": "PROCESS SOCKET TABLE DECODE"
+}

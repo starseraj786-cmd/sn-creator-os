@@ -1,0 +1,8 @@
+{
+  "source_checkpoint": "v4.40",
+  "server_sha256": "0a71c86b179b99186d68771c36dcc1fdec6f0e38508615cb9a31ea119ae1b65d",
+  "github_publish_ready": true,
+  "railway_candidate": true,
+  "application_changes": false,
+  "next_external_action": "push package contents to target GitHub repository"
+}

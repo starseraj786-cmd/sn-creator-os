@@ -1,0 +1,25 @@
+{
+  "syntax_ok": true,
+  "main_guards": [
+    {
+      "line": 20,
+      "test": "__name__ == '__main__'",
+      "body_lines": [
+        [
+          21,
+          "Expr"
+        ]
+      ]
+    }
+  ],
+  "server_lifecycle_calls": [
+    {
+      "method": "serve_forever",
+      "line": 21
+    }
+  ],
+  "environment_get_calls": [
+    "os.environ.get('PORT', '8000')"
+  ],
+  "status": "STARTUP PATH STATIC AUDIT"
+}

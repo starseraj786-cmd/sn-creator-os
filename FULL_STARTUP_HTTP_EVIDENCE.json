@@ -1,0 +1,30 @@
+{
+  "port": 18991,
+  "process_running_before_termination": true,
+  "results": {
+    "/health": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "/ready": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "/": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "/unknown": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  },
+  "checks": {
+    "/health": false,
+    "/ready": false,
+    "/": false,
+    "/unknown": false
+  },
+  "passed": 0,
+  "total": 4,
+  "process_exit_code": -15,
+  "stdout": "",
+  "stderr": "",
+  "status": "REAL FULL SERVER STARTUP REGRESSION"
+}

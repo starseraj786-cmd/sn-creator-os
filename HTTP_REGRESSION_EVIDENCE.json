@@ -1,0 +1,32 @@
+{
+  "syntax_ok": true,
+  "bad_send_json_calls_remaining": [],
+  "results": {
+    "/health": {
+      "status": 200,
+      "body": "{\"status\":\"ok\"}"
+    },
+    "/ready": {
+      "status": 200,
+      "body": "{\"status\":\"ready\"}"
+    },
+    "/": {
+      "status": 200,
+      "body": "{\"service\":\"SN CREATOR OS\"}"
+    },
+    "/unknown": {
+      "status": 404,
+      "body": "{\"error\":\"not found\"}"
+    }
+  },
+  "checks": {
+    "/health": true,
+    "/ready": true,
+    "/": true,
+    "/unknown": true
+  },
+  "passed": 4,
+  "total": 4,
+  "clean_shutdown": true,
+  "status": "REAL IN-PROCESS HTTP REGRESSION AFTER JSON HELPER FIX"
+}

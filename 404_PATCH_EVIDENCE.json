@@ -1,0 +1,7 @@
+{
+  "patch_applied": true,
+  "syntax_ok": true,
+  "final_if_has_else": true,
+  "explicit_404_literal_present": true,
+  "status": "404 FALLBACK PATCH + AST VALIDATION"
+}

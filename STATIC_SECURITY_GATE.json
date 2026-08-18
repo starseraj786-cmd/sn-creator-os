@@ -1,0 +1,18 @@
+{
+  "files_checked": 54,
+  "checks": {
+    "no_obvious_hardcoded_secrets": true,
+    "no_private_key_material": true,
+    "no_new_privileges": true,
+    "read_only_container": true,
+    "tmpfs_for_tmp": true,
+    "health_endpoint_present": true,
+    "readiness_endpoint_present": true
+  },
+  "passed": 7,
+  "total": 7,
+  "findings": [],
+  "docker_runtime_verified": false,
+  "production_deployed": false,
+  "status": "STATIC SECURITY GATE"
+}

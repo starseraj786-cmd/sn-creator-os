@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "page_load": true,
+    "title_marker": true,
+    "health_button": true,
+    "health_api": true
+  },
+  "passed": 4,
+  "total": 4,
+  "browser_automation": "not_run",
+  "scope": "browser-facing E2E contract"
+}

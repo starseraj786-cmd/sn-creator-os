@@ -1,0 +1,11 @@
+{
+  "startup_lines": [
+    "from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer",
+    "if __name__==\"__main__\":",
+    "    ThreadingHTTPServer((\"127.0.0.1\",int(os.environ.get(\"PORT\",\"8000\"))),Handler).serve_forever()"
+  ],
+  "server_line_count": 20,
+  "has_main_guard": true,
+  "has_serve_forever": true,
+  "has_server_constructor": true
+}

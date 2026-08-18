@@ -1,0 +1,7 @@
+{
+  "docker_available": false,
+  "docker_version_check": {
+    "error": "PermissionError: [Errno 13] Permission denied: 'docker'"
+  },
+  "status": "DOCKER NOT AVAILABLE IN EXECUTION ENVIRONMENT; BUILD/RUN NOT EXECUTED"
+}

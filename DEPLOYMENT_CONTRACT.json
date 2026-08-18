@@ -1,0 +1,10 @@
+{
+  "source_checkpoint": "v4.35",
+  "server_sha256": "fb76b71dfdfc5941ff0c43afc90ac7ed267fe3fb6ce76032ed84ae588179ead8",
+  "dockerfile_sha256": "810d88a3f7b49cce7b33f72654bb15d224641852ac77fd6afc893359ffa4ce9e",
+  "docker_runtime_verified": false,
+  "python_subprocess_validation_verified": false,
+  "application_in_process_http_verified": true,
+  "external_dependencies": [],
+  "status": "DEPLOYMENT CONTRACT LOCKED \u2014 RUNTIME VERIFICATION PENDING"
+}

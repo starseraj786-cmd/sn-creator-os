@@ -1,0 +1,10 @@
+{
+  "backup_created": true,
+  "original_rows": 250,
+  "restored_rows": 250,
+  "row_count_match": true,
+  "content_hash_match": true,
+  "restore_verified": true,
+  "scope": "local backup/restore drill",
+  "production_certification": false
+}

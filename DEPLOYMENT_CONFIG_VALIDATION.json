@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "dockerfile_has_base_image": true,
+    "dockerfile_sets_workdir": true,
+    "dockerfile_exposes_8000": true,
+    "compose_restart_policy": true,
+    "compose_read_only": true,
+    "compose_no_new_privileges": true,
+    "compose_tmpfs": true,
+    "env_template_exists": true,
+    "deployment_checklist_exists": true
+  },
+  "passed": 9,
+  "total": 9,
+  "docker_runtime_tested": false,
+  "status": "CONFIGURATION STATIC VALIDATION PASS \u2014 DOCKER RUNTIME STILL PENDING"
+}

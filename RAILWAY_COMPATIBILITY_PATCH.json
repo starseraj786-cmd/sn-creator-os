@@ -1,0 +1,11 @@
+{
+  "from_version": "v4.38",
+  "to_version": "v4.39",
+  "change": "startup bind host only",
+  "old_constructor": "ThreadingHTTPServer((\"127.0.0.1\",int(os.environ.get(\"PORT\",\"8000\"))),Handler)",
+  "new_constructor": "ThreadingHTTPServer((\"0.0.0.0\",int(os.environ.get(\"PORT\",\"8000\"))),Handler)",
+  "syntax_ok": true,
+  "routing_changes": false,
+  "server_sha256": "0a71c86b179b99186d68771c36dcc1fdec6f0e38508615cb9a31ea119ae1b65d",
+  "status": "RAILWAY_BIND_COMPATIBILITY_PATCH"
+}

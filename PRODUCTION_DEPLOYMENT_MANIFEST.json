@@ -1,0 +1,14 @@
+{
+  "source": "v4.37",
+  "phase_order": [
+    "package",
+    "build",
+    "run",
+    "health",
+    "external",
+    "lock"
+  ],
+  "production_runtime_status": "PENDING_REAL_HOST_VERIFICATION",
+  "application_contract": "LOCKED",
+  "no_application_changes": true
+}

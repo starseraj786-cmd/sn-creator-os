@@ -1,0 +1,20 @@
+{
+  "release": "v3.5",
+  "release_candidate_frozen": true,
+  "checks": {
+    "python_syntax": true,
+    "required_artifacts": true,
+    "service_stress_250": true,
+    "http_stress_250": true,
+    "db_stress_250": true,
+    "browser_contract": true,
+    "security_audit": true,
+    "backup_restore": true
+  },
+  "passed": 8,
+  "total": 8,
+  "immutable_manifest_sha256": "ca91f1b2da87c648928df58efad5e302992481b45c2b77fd0053d9a60a6d2b32",
+  "docker_runtime_verified": false,
+  "production_deployed": false,
+  "status": "RELEASE CANDIDATE FROZEN \u2014 PRE-DEPLOYMENT VALIDATED"
+}

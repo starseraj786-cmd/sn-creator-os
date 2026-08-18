@@ -1,0 +1,52 @@
+{
+  "syntax_ok": true,
+  "branches": [
+    {
+      "paths": [
+        "/health"
+      ],
+      "calls": []
+    },
+    {
+      "paths": [
+        "/ready"
+      ],
+      "calls": []
+    },
+    {
+      "paths": [
+        "/"
+      ],
+      "calls": [
+        {
+          "method": "send_response",
+          "args": [
+            200
+          ]
+        },
+        {
+          "method": "_send_json",
+          "args": [
+            404,
+            {
+              "error": "not found"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fallback_404": [
+    [
+      404,
+      null
+    ]
+  ],
+  "expected_contract": {
+    "/health": "200 + status ok",
+    "/ready": "200 + status ready",
+    "/": "200",
+    "unknown": "404 + not found"
+  },
+  "status": "STATIC API CONTRACT REGRESSION COMPLETE"
+}

@@ -1,0 +1,8 @@
+{
+  "release": "v3.5",
+  "handoff_package_created": true,
+  "deployment_evidence_template": true,
+  "go_no_go": "NO-GO / NOT DEPLOYED",
+  "production_deployed": false,
+  "status": "PRODUCTION HANDOFF READY"
+}
