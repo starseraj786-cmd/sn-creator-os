@@ -1,15 +1,17 @@
-FROM node:20-alpine
+FROM python:3.12-slim@sha256:57cd7c3a7a273101a6485ba99423ee568157882804b1124b4dd04266317710de
 
 WORKDIR /app
 
-COPY package*.json ./
+COPY . /app
 
-RUN npm install
+RUN addgroup --system appgroup && adduser --system --ingroup appgroup appuser \
+    && chown -R appuser:appgroup /app
 
-COPY . .
+USER appuser
 
-ENV NODE_ENV=production
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
 
 EXPOSE 8000
 
-CMD ["node", "server.js"]
+CMD ["python", "server.py"]
